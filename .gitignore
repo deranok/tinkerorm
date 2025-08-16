@@ -1,0 +1,6 @@
+\.phpunit.result.cache
+phpini.php
+phpunit
+test.php
+testoutput
+xdebuginfo.php
